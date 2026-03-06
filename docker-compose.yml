@@ -1,0 +1,8 @@
+version: '3.9'
+services:
+  knox-vuln-lab:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
