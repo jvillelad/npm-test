@@ -1,1 +1,1 @@
-This is a harmless lab file used to test insecure file download handling.
+This is an intentionally vulnerable local-only lab artifact.

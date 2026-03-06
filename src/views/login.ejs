@@ -1,27 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Login</title>
-</head>
-<body>
-  <h1>Login</h1>
-
-  <% if (error) { %>
-    <p><strong>Error:</strong> <%= error %></p>
-  <% } %>
-
-  <% if (token) { %>
-    <p><strong>JWT:</strong> <%= token %></p>
-    <p><a href="/">Go home</a></p>
-  <% } %>
-
-  <form action="/login" method="post">
-    <label>Username <input type="text" name="username" /></label><br />
-    <label>Password <input type="password" name="password" /></label><br />
+<html><body>
+  <h2>Login</h2>
+  <% if (error) { %><p><%= error %></p><% } %>
+  <form method="post" action="/login">
+    <input name="username" value="admin" />
+    <input name="password" value="password" />
     <button type="submit">Login</button>
   </form>
-
-  <p>Lab users: admin / password, alice / alice123, bob / bob123</p>
-</body>
-</html>
+</body></html>

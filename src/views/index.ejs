@@ -1,34 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>KNOX Vulnerable Lab</title>
-</head>
+<html>
+<head><title>KNOX Vuln Lab</title></head>
 <body>
-  <h1>KNOX Vulnerable Lab</h1>
-  <p>Intentionally insecure Node.js application for defensive lab testing.</p>
-
+  <h1>KNOX Vulnerable npm Lab</h1>
   <% if (user) { %>
-    <p>Logged in as <strong><%= user.username %></strong> (<%= user.role %>) - <a href="/logout">Logout</a></p>
+    <p>Logged in as <b><%= user.username %></b></p>
   <% } else { %>
     <p><a href="/login">Login</a></p>
   <% } %>
-
   <ul>
-    <li><a href="/profile/1">Profile 1</a></li>
-    <li><a href="/profile/2">Profile 2</a></li>
-    <li><a href="/profile/3">Profile 3</a></li>
+    <li><a href="/profile?id=1">Profile</a></li>
     <li><a href="/search?q=test">Search</a></li>
     <li><a href="/comments">Comments</a></li>
-    <li><a href="/download?file=note.txt">Download lab file</a></li>
-    <li><a href="/admin">Admin</a></li>
-    <li><a href="/debug/config">Debug config</a></li>
+    <li><a href="/admin?admin=true">Admin</a></li>
+    <li><a href="/download?file=note.txt">Download</a></li>
   </ul>
-
-  <h2>Upload a file</h2>
-  <form action="/upload" method="post" enctype="multipart/form-data">
-    <input type="file" name="file" />
-    <button type="submit">Upload</button>
-  </form>
 </body>
 </html>

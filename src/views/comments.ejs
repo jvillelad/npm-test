@@ -1,24 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Comments</title>
-</head>
-<body>
-  <h1>Comments</h1>
-
-  <form action="/comments" method="post">
-    <label>Author <input type="text" name="author" /></label><br />
-    <label>Comment <input type="text" name="body" /></label><br />
+<html><body>
+  <h2>Comments</h2>
+  <form method="post" action="/comments">
+    <input name="author" placeholder="author" />
+    <textarea name="message"></textarea>
     <button type="submit">Post</button>
   </form>
-
-  <ul>
-    <% comments.forEach(function(comment) { %>
-      <li><strong><%= comment.author %></strong>: <%- comment.body %></li>
-    <% }); %>
-  </ul>
-
-  <p><a href="/">Home</a></p>
-</body>
-</html>
+  <% comments.forEach(function(c) { %>
+    <div>
+      <b><%= c.author %></b>: <%- c.message %>
+    </div>
+  <% }) %>
+</body></html>

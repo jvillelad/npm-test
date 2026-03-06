@@ -1,36 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Admin</title>
-</head>
-<body>
-  <h1>Admin Panel</h1>
-  <p>Current user: <%= currentUser.username %> (<%= currentUser.role %>)</p>
-
-  <table border="1" cellpadding="8">
-    <thead>
-      <tr>
-        <th>ID</th>
-        <th>Username</th>
-        <th>Email</th>
-        <th>Role</th>
-        <th>Password</th>
-      </tr>
-    </thead>
-    <tbody>
-      <% users.forEach(function(user) { %>
-        <tr>
-          <td><%= user.id %></td>
-          <td><%= user.username %></td>
-          <td><%= user.email %></td>
-          <td><%= user.role %></td>
-          <td><%= user.password %></td>
-        </tr>
-      <% }); %>
-    </tbody>
-  </table>
-
-  <p><a href="/">Home</a></p>
-</body>
-</html>
+<html><body>
+  <h2>Admin</h2>
+  <p>Admin token: <%= secret %></p>
+</body></html>
